@@ -76,7 +76,7 @@ On screens up to 980px wide content is displayed vertically. For bigger screens 
 
 * A menu bar was redundant on screen sizes where grid layout was used.
 
-* On mobile screens  it would have added unnecessary complexity. Scrolling was opted as the easy way of navigating such a small page.
+* On mobile screens  it would have added unnecessary complexity. Scrolling was opted as an easy way of navigating such a small page.
 
 ## Content 
 
@@ -85,9 +85,9 @@ My aim was to design a visually appealing site with images, audio samples with b
 * Prominent informative titles.
 * Appealing colour combinations with sufficient contrast.
 * Big fonts.
-* No walls of words. Short simple language.
+* No walls of words. Plain language and short sentences.
 
-### Palette
+## Palette
 ![#F9F871](https://placehold.co/60x30/F9F871/F9F871.png) `#F9F871`
 
 ![#FF659D](https://placehold.co/60x30/FF659D/FF659D.png) `#FF659D`
@@ -97,6 +97,13 @@ My aim was to design a visually appealing site with images, audio samples with b
 ![#246D7C](https://placehold.co/60x30/246D7C/246D7C.png) `#246D7C`
 
 ![#56BB91](https://placehold.co/60x30/56BB91/56BB91.png) `#56BB91`
+
+## Resources 
+* Janine (Ginny) Redish, Letting Go of the Words: Writting Web content that Works, 2nd Edition, 2012.
+* Steve Krug, Don't Make Me Think, Revisited, 3rd Edition, 2014.
+* Caroline Jarret, Gerry Gaffney, Forms that Work: Designing Web Forms for Usability, 1st Edition, 2008.
+* ColorSpace, <https://mycolor.space/>.
+* WebAIM, WAVE: Web Accessibility Evaluation Tool, <https://wave.webaim.org>
 
 
 
