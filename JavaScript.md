@@ -2,7 +2,7 @@ This site has two interactive elements:
 * A music sections with four buttons that play music samples from recordings I made at home of myself playing various musical instruments.
 * A Q&A section where the answer is shown when the you click on each question.
 
-## Music Section
+## Audio Section
 
 I started with an object that contained the url and a name given that would be displayed inside each button:
 
@@ -81,7 +81,7 @@ As an example (some code here is omitted for simplicity) the code above is rende
 </audio>
 ```
 
-## Audio Play/Pause Function
+## Play/Pause Function
 
 Now that we have our HTML to which awe can add the colours and borders and icons etc etc we need to create a function that lets us play and pause the music when we click each button.
 I created a function that takes 2 parameters, the first one is the key word that I used to name the `button`'s class and the `audio`'s id; the second one is our original `audioData` object:
