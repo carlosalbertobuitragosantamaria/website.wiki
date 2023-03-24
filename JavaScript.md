@@ -96,7 +96,7 @@ const playPause = (song, object) => {
     if (count === 0) {
         count = 1;
         track.play();
-        button.innerHTML = `{object.name}`;
+        button.innerHTML = `${object.name}`;
     } 
     else {
         count = 0;
@@ -137,3 +137,45 @@ track.pause();
 button.innerHTML = 'thumb piano'; // play icon added
 ```
 
+## Button Click
+
+Having our function ready, we can then add an event listener for each button and run that function on click:
+
+```javascript
+const buttons = document.querySelectorAll('.mbira, .guitar, .chant, .cretan');
+
+buttons.forEach(button => {
+    button.addEventListener('click', () => {
+        let data = button.classList.value;
+        playPause(data, audioData[data]);
+    });
+});
+```
+I assigned the button's class (e.g. mbira) to a variable `data`. so the function would run with 
+`playPause('mbira', audioData['mbira'])` as the arguments of this example.
+
+The last thing we need to do is to reset button when the track ends, but instead of doing it one at a time, we'll do it all together:
+```javascript
+const allAudio = document.querySelectorAll('#mbira, #guitar, #chant, #cretan');
+
+allAudio.forEach(track => {
+    track.addEventListener('ended', () => {
+        count = 0;
+        let trackName = track.classList.value.split(' ')[1].substring(7);
+        let trackButton = document.querySelector(`.${trackName}`);
+        trackButton.innerHTML = `${audioData[`${trackName}`].name}`
+    });
+});
+```
+Please allow me to explain this piece of code that hurts my brain when I read it:
+
+`track.classList.value.split(' ')[1].substring(7)`
+
+Using our same example:
+
+* `track.classList.value` returns the string: `audio audio__mbira`
+* `.split(' ')` returns an array: `['audio', 'audio__mbira']`
+* `[1]` returns a string (the 2nd item): `audio__mbira`
+* `.substring(7)` returns: `mbira` :nail_care:
+
+The reason why is because we need that keyword and we're taking it from the `<audio class='audio audio__mbira'>` and we need it so we can change the button's icon. That's all. Very important though.
