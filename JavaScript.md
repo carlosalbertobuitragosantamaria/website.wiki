@@ -179,3 +179,32 @@ Using our same example:
 * `.substring(7)` returns: `mbira` :nail_care:
 
 The reason why is because we need that keyword and we're taking it from the `<audio class='audio audio__mbira'>` and we need it so we can change the button's icon. That's all. Very important though.
+
+## Q&A Section
+This section is fairly straight forward:
+* A button that contains the question
+* Upon click the answer is shown.
+
+First when select the buttons from within the HTML, and that's easy, since they all answers share the same class values.
+
+```javascript
+const codingQuestions = [...document.querySelectorAll('.coding__question')];
+```
+
+Then each time we click a button, the corresponding answer shows/hides:
+
+```javascript
+codingQuestions.forEach(question => {
+    const questionClass = question.classList.value.split(' ').splice(1).toString();
+    const answer = document.querySelector(`.${questionClass} + p`);
+
+    question.addEventListener('click', () => {
+        answer.classList.toggle('coding__answer_show');
+    });
+});
+```
+`questionClass` is the class value of the clicked button, e.g. `coding__question coding__q1`
+
+
+
+
