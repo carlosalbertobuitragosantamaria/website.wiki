@@ -203,7 +203,29 @@ codingQuestions.forEach(question => {
     });
 });
 ```
-`questionClass` is the class value of the clicked button, e.g. `coding__question coding__q1`
+`questionClass` is the class value of the clicked button:
+
+* `question.classList.value = coding__question coding__q1`
+* `.split()` method returns an array: `["coding__question","coding__q1"]`
+* `.splice(1)` returns `["coding__q1"]`
+* `.toString()` converts it into a string.
+
+So now we have the class that is unique to each question we  can say: show the paragraph that is immediately after this button:  `"questionClass + p"` and add the class `"show"`.
+
+the CSS for the answers is very straight forward:
+
+```css
+
+.coding__answer {
+  display: none;
+}
+
+.coding__answer_show {
+  display: initial;
+}
+```
+
+
 
 
 
