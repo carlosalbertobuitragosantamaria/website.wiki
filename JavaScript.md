@@ -208,7 +208,7 @@ codingQuestions.forEach(question => {
 * `question.classList.value = coding__question coding__q1`
 * `.split()` method returns an array: `["coding__question","coding__q1"]`
 * `.splice(1)` returns `["coding__q1"]`
-* `.toString()` converts it into a string.
+* `.toString()` converts it into a string: `coding__q1`
 
 So now we have the class that is unique to each question we  can say: show the paragraph that is immediately after this button:  `"questionClass + p"` and add the class `"show"`.
 
